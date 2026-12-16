@@ -1,0 +1,18 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# SQLite database
+scan_history.db
+*.db
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Python environment files
+.env
+dashboard/app_backup.py

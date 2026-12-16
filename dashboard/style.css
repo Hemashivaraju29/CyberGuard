@@ -1,0 +1,151 @@
+/* =========================================
+   CYBERGUARD - DARK CYBERSECURITY THEME
+========================================= */
+
+:root {
+  --navy: #080f1e;
+  --navy-light: #162238;
+  --blue: #3b82f6;
+  --blue-light: #1e3a5f;
+  --background: #0b1220;
+  --surface: #162238;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --border: #293952;
+}
+
+/* Main application */
+.stApp {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+/* Main content */
+.main .block-container {
+  padding: 2rem 2.5rem 3rem;
+  max-width: 1500px;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+  background-color: var(--navy);
+}
+
+[data-testid="stSidebar"] * {
+  color: #e2e8f0;
+}
+
+[data-testid="stSidebar"] hr {
+  border-color: #293952;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4 {
+  color: #f8fafc !important;
+  font-weight: 700;
+}
+
+/* Normal text */
+.stApp p,
+.stApp label,
+.stApp li {
+  color: #cbd5e1;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+[data-testid="stMetricValue"] {
+  color: #60a5fa;
+}
+
+[data-testid="stMetricLabel"] {
+  color: #cbd5e1;
+}
+
+/* Containers */
+[data-testid="stVerticalBlockBorderWrapper"] {
+  background-color: var(--surface);
+  border-color: var(--border);
+  border-radius: 12px;
+}
+
+/* Buttons */
+.stButton > button {
+  background-color: var(--blue);
+  color: #ffffff;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  padding: 0.55rem 1.2rem;
+  font-weight: 600;
+}
+
+.stButton > button:hover {
+  background-color: #2563eb;
+  border-color: #60a5fa;
+  color: #ffffff;
+}
+
+/* Input fields */
+.stTextInput input {
+  background-color: #111c30;
+  color: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.stTextInput input::placeholder {
+  color: #64748b;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+  border-radius: 10px;
+}
+
+/* Download buttons */
+.stDownloadButton > button {
+  background-color: #162238;
+  color: #60a5fa;
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+}
+
+.stDownloadButton > button:hover {
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+/* Dividers */
+.stApp hr {
+  border-color: var(--border);
+}
+
+/* Navigation selection */
+[data-testid="stSidebar"] input[type="radio"] {
+  accent-color: #3b82f6;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .main .block-container {
+    padding: 1rem;
+  }
+}
